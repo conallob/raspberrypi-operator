@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/google/cel-go v0.29.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	k8s.io/api v0.32.3
 	k8s.io/apiextensions-apiserver v0.32.3
 	k8s.io/apimachinery v0.37.3
